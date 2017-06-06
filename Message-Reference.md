@@ -1,12 +1,19 @@
 Message Class Reference
 
 ID_MAKEARS = 'AA';
+
 ID_MAKENONARS = 'AB';
+
 ID_QUERYARS = 'AC';
+
 ID_ARSDATA = 'AD';
+
 ID_QUERYROUTE = 'AE';
+
 ID_QUERYPATH = 'AF';
+
 ID_SBAON = 'AG';
+
 ID_SBAOFF = 'AH';
 ID_SBAREMSET = 'AI';
 ID_SBAREMCAN = 'AJ';
