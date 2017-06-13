@@ -34,3 +34,4 @@
 |<b>Interpose</b>|B<i>(id)</i> Td [SET]|
 |REM applied to signal, Set route|[OVR] S<i>(entry)</i> S<i>(exit)</i> [SET]|
 |Apply Reminder to Signal|[REM] S<i>(entry)</i> [SET]|
+|Trust Line Up|TRJA "TIPLOC" HH:MM [SET]|
