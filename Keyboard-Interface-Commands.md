@@ -9,7 +9,7 @@
 |F5|Key Points Normal|
 |F6|Points Centre|
 |F7|Key Points Reverse|
-|ESC|Cancel|
+|DEL|Cancel|
 |Enter|Set|
 
 ***
